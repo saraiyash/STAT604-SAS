@@ -1,0 +1,10 @@
+
+  Obs  First  Gender   EmpID  Type            Phone
+-----  -----  ------  ------  ----  ---------------
+    1  Togar  M       121150  Home  +61(2)5555-1793
+    2  Togar  M       121150  Work  +61(2)5555-1794
+    3  Kylie  F       121151  Home  +61(2)5555-1849
+    4  Birin  M       121152  Work  +61(2)5555-1850
+    5  Birin  M       121152  Home  +61(2)5555-1665
+    6  Birin  M       121152  Cell  +61(2)5555-1666
+

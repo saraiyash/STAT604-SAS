@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_ifthen_multiout",
+  "source_file": "11-IFThen.sas",
+  "source_blob_sha": "d7da64d90a852f9dd427d8b5cea4d0957eddb3e7",
+  "source_commit": "9a36d14973f4ba4fe25fd487bd2fb2ef884c6b32",
+  "notes": "IF-THEN/ELSE and multi-output DATA step (OUTPUT under40/over40) kept verbatim on sashelp.cars. The file's LENGTH statement sat as a dangling statement after a RUN; (invalid SAS placement, a copy/paste artifact from the lesson); moved it inside the DATA step it demonstrates. Added trailing PROC PRINT calls (the original file ends at RUN with no printed output) so the bundle's result is observable."
+}

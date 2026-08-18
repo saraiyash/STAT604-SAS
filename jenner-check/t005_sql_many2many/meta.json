@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_sql_many2many",
+  "source_file": "18-Many2Many.sas",
+  "source_blob_sha": "3750230b353396b27acf5745dbba94cdeef7973e",
+  "source_commit": "9a36d14973f4ba4fe25fd487bd2fb2ef884c6b32",
+  "notes": "Copied unmodified: the EmpsAUUS/PhoneO inline DATALINES, the many-to-many MERGE BY Country, and the equivalent PROC SQL two-table join. No substitution needed."
+}

@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-18T01:47:52Z",
+  "_captured_run_id": "r_de5310ff212843fabb2e5e7caa7c7e54",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote EmpsAU (3 rows, 3 columns).",
+    "NOTE: Wrote Phones (6 rows, 3 columns).",
+    "NOTE: Wrote Empphones (6 rows, 5 columns).",
+    "NOTE: PROC PRINT completed: 6 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

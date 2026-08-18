@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-18T01:47:23Z",
+  "_captured_run_id": "r_5e0d1cd2825746d58f919d5e3a3746b0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC PRINT completed: 3 observations printed, 15 variables",
+    "NOTE: Wrote Wagon (8 rows, 15 columns).",
+    "NOTE: Option TITLE changed to Analysis of &CarType Data.",
+    "NOTE: Wrote cheapcars (33 rows, 15 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

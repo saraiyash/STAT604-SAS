@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_transpose",
+  "source_file": "20-Transpose.sas",
+  "source_blob_sha": "6a3c9dbc60e05f3c8645a690253c5ae094e0d1d7",
+  "source_commit": "9a36d14973f4ba4fe25fd487bd2fb2ef884c6b32",
+  "notes": "PROC TRANSPOSE on sashelp.class with a LABEL step kept from the file. Added OUT=/ID/VAR (Name, Height, Weight) per the exercise's own inline instructions (\"Add the OUT= option...Add the following ID statement...VAR statement\") so the transpose produces the split table the lesson walks through rather than the bare, unlabeled default transpose."
+}
