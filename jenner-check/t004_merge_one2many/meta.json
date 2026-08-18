@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_merge_one2many",
+  "source_file": "17-Combining Data.sas",
+  "source_blob_sha": "bffce2f1fa2a87506bdb7a68a28db603599cad08",
+  "source_commit": "9a36d14973f4ba4fe25fd487bd2fb2ef884c6b32",
+  "notes": "Copied unmodified: the EmpsAU/Phones inline DATALINES blocks and the one-to-many MERGE BY EmpID. No substitution needed, data already lives inline in the script."
+}

@@ -1,0 +1,19 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC PRINT data=sashelp.class
+
+NOTE: PROC PRINT completed: 19 observations printed, 5 variables
+NOTE: DATA class
+
+
+NOTE: Read 19 rows from sashelp.class.
+NOTE: Wrote class (19 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TRANSPOSE data=class
+
+NOTE: Created 2 rows.
+NOTE: Output written to /tmp/work/r_dc869c74f04e43c4844822d0f4cfdfc8/work/a1286b56-61a1-43bb-9f16-5a11eefd962f/class_t.avro.
+NOTE: PROC PRINT data=class_t
+
+NOTE: PROC PRINT completed: 2 observations printed, 21 variables

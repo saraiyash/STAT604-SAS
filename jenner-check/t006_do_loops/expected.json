@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-18T01:48:20Z",
+  "_captured_run_id": "r_b3a1cda4dc574fe8be57b17061fcceaa",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote YearlySavings (12 rows, 3 columns).",
+    "NOTE: Wrote YearlySavingW (5 rows, 3 columns).",
+    "NOTE: Wrote YearlySavingU (5 rows, 3 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

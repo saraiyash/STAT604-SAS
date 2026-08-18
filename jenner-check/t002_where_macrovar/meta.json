@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_where_macrovar",
+  "source_file": "10-Where.sas",
+  "source_blob_sha": "715c4d67fa340d82e7d721ef7d93295eb43f0750",
+  "source_commit": "9a36d14973f4ba4fe25fd487bd2fb2ef884c6b32",
+  "notes": "Copied unmodified: WHERE with basic operators, %LET macro variables substituted into WHERE/dataset names, on sashelp.cars. No substitution needed."
+}

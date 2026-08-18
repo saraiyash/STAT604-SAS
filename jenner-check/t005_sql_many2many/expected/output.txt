@@ -1,0 +1,25 @@
+
+  Obs   First  Gender  Country            Phone
+-----  ------  ------  -------  ---------------
+    1  Togar   M       AU       +61(2)5555-1500
+    2  Kylie   F       AU       +61(2)5555-1600
+    3  Kylie   F       AU       +61(2)5555-1700
+    4  Stacey  F       US       +1(305)555-1500
+    5  Gloria  F       US       +1(305)555-1600
+    6  James   M       US       +1(305)555-1600
+
+  Obs   First  Gender  Country            Phone
+-----  ------  ------  -------  ---------------
+    1  Togar   M       AU       +61(2)5555-1500
+    2  Togar   M       AU       +61(2)5555-1600
+    3  Togar   M       AU       +61(2)5555-1700
+    4  Kylie   F       AU       +61(2)5555-1500
+    5  Kylie   F       AU       +61(2)5555-1600
+    6  Kylie   F       AU       +61(2)5555-1700
+    7  Stacey  F       US       +1(305)555-1500
+    8  Stacey  F       US       +1(305)555-1600
+    9  Gloria  F       US       +1(305)555-1500
+   10  Gloria  F       US       +1(305)555-1600
+   11  James   M       US       +1(305)555-1500
+   12  James   M       US       +1(305)555-1600
+

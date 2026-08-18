@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_do_loops",
+  "source_file": "19-loops.sas",
+  "source_blob_sha": "1b97d69c50a545ebc20b7284864cc8b2168989b4",
+  "source_commit": "9a36d14973f4ba4fe25fd487bd2fb2ef884c6b32",
+  "notes": "Kept the three DATA _null_-free loop demos (iterative DO, DO WHILE, DO UNTIL building YearlySavings*) byte-for-byte. Dropped the file's first DATA step, which reads sashelp.shoes -- a sample table this engine doesn't ship -- so the bundle exercises the three loop forms that are the lesson's actual point."
+}

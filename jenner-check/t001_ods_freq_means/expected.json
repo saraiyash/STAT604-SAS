@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-18T01:47:05Z",
+  "_captured_run_id": "r_4d3b253e9ab9403e80d205f2d54f5005",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC PRINT completed: 7 observations printed, 4 variables",
+    "NOTE: PROC PRINT completed: 100 observations printed, 15 variables",
+    "NOTE: Option TITLE changed to Create a Table of Contents."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

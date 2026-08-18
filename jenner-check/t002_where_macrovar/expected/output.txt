@@ -1,0 +1,31 @@
+
+  Obs      MAKE     MODEL  TYPE  ORIGIN  DRIVETRAIN   MSRP  INVOICE  ENGINESIZE  CYLINDERS  HORSEPOWER  MPG_CITY  MPG_HIGHWAY  WEIGHT  WHEELBASE  LENGTH
+-----  --------  --------  ----  ------  ----------  -----  -------  ----------  ---------  ----------  --------  -----------  ------  ---------  ------
+   63  Buick     R136 SUV  SUV   USA     All         27470    24997         3.7          8         208        13           22    4815        115     179
+   78  Cadillac  G259 SUV  SUV   USA     Front       29465    26223         3.8          8         254        14           17    4865        105     182
+   83  Cadillac  M987 SUV  SUV   USA     Front       28495    26215         3.8          8         288        13           22    4335        107     178
+
+                                               Analysis of &CarType Data
+
+
+  Obs   Type       Make       Model   MSRP
+-----  -----  ---------  ----------  -----
+    1  Wagon  Acura      V321 Wagon  25180
+    2  Wagon  Audi       E358 Wagon  28295
+    3  Wagon  BMW        M395 Wagon  26195
+    4  Wagon  Buick      E518 Wagon  24975
+    5  Wagon  Buick      T432 Wagon  24095
+    6  Wagon  Cadillac   C469 Wagon  22000
+    7  Wagon  Cadillac   M555 Wagon  22875
+    8  Wagon  Chevrolet  K506 Wagon  25115
+
+                                               Analysis of &CarType Data
+
+                                                  The MEANS Procedure
+
+ Variable     Label                                      N              Mean          Std Dev           Minimum           Maximum
+ --------------------------------------------------------------------------------------------------------------------------------
+ MSRP         Manufacturer suggested retail price        8     24841.2500000     1944.3815579     22000.0000000     28295.0000000
+ MPG_Highway  Highway miles per gallon                   8        28.3750000        1.6850180        26.0000000        31.0000000
+ --------------------------------------------------------------------------------------------------------------------------------
+

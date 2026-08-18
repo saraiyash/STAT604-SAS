@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ods_freq_means",
+  "source_file": "04-ODS demo.sas",
+  "source_blob_sha": "01340ab359970d10214f9421bfdc965e60ab549f",
+  "source_commit": "9a36d14973f4ba4fe25fd487bd2fb2ef884c6b32",
+  "notes": "PROC FREQ / PROC MEANS / PROC PRINT logic kept verbatim on sashelp.class, sashelp.vstyle, sashelp.cars; ODS PDF/HTML destinations (local Windows paths) dropped since they only route output, the tabulation logic under test is unchanged."
+}
